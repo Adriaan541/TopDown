@@ -4,7 +4,7 @@
 
 ## Introduction
 
-This is a hobby project serving two purposes. Learning more about scalable codebases and general entertainment. At this moment the project is still being worked on, the development focus therefore lies on building systems rather than content for the game.
+This is a hobby project serving two purposes: learning more about scalable codebases and general entertainment. At this moment the project is still being worked on, the development focus therefore lies on building systems rather than content for the game.
 There is a small playable demo available under Releases. That being said, here is some of the content actively being worked on:
 
 ## Character Customization
