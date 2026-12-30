@@ -1,4 +1,4 @@
-public class GenericQuestNPC : HumanEntityController, IActionExecutor, ISaveLoadReceiver
+public class MinimalQuestNPC : HumanEntityController, IActionExecutor, ISaveLoadReceiver
 {
     [SerializeField] private DialogueGraph dialogueGraph;
     public const string ID = "QuestNPC";
